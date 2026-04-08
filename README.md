@@ -15,9 +15,6 @@ Finance and Accounting professional with experience in Accounts Payable and Acco
 Interactive dashboard developed with Streamlit to analyze vehicle data and support data exploration.  
 Link: https://github.com/antoniosaga/SPRINT-7
 
-### Interactive Dashboard with Streamlit
-Data visualization application that allows users to explore datasets through dynamic charts.  
-Link: https://github.com/antoniosaga/sprint-7-dashboard
 
 ## Professional Interests
 - Financial analysis and reporting
